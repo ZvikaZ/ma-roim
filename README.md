@@ -4,6 +4,7 @@
 Point your phone at the view and see the names of the mountains, towns and landmarks.
 
 - [Google Play](https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim)
+- 🍎 גרסה לאייפון בדרך · iPhone version coming soon
 - [מדיניות פרטיות · Privacy policy](PRIVACY.md)
 - [מחיקת מידע · Delete your data](DELETE-DATA.md)
 - [דיווח על בעיה · Report a problem](https://github.com/ZvikaZ/ma-roim/issues)
