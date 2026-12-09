@@ -1,0 +1,82 @@
+# מדיניות פרטיות – מה רואים?
+
+עודכן: 6 בדצמבר 2026
+
+"מה רואים?" מציגה מעל תמונת המצלמה את שמות ההרים, היישובים והאתרים שמולך.
+האפליקציה לא דורשת הרשמה, אין בה פרסומות ואין בה כלי מעקב או סטטיסטיקה.
+
+## מצלמה
+תמונת המצלמה מוצגת ומעובדת בטלפון בלבד (למשל לזיהוי קו הרכס לכיול). היא לא נשמרת ולא נשלחת לשום מקום.
+חריגים: כפתור 📷 צילום שומר את מה שעל המסך בגלריה של הטלפון שלך, וכפתור "שמור לבדיקה" (מוסתר כברירת מחדל) שומר תמונה בטלפון, רק כשלוחצים עליהם. מה תעשה בקבצים בידיים שלך. צילום מסך נשלח למפתח רק אם סימנת לצרף אותו להודעה (ראו "הודעה למפתח").
+
+## מיקום
+המיקום שלך משמש בטלפון לחישוב מה נמצא מולך. הוא לא נשמר בשרת שלנו (אין לנו שרת) ולא נמסר למפרסמים.
+כדי להביא מידע, האפליקציה פונה לשירותים ציבוריים חיצוניים, ואלה רואים את אזור המיקום:
+- **אריחי גובה** (Amazon S3, Terrain Tiles) – מספרי אריחי מפה של האזור שסביבך.
+- **OpenStreetMap / Overpass** – אזור סביבך, רק אם אתה מחוץ לאזור שהמידע עליו כבר נמצא באפליקציה, או כשאתה מבקש רענון.
+- **OSRM** (חישוב זמן נסיעה, באנדרואיד בלבד) – המיקום שלך והיעד, כשאתה פותח כרטיס של מקום.
+- **GitHub Pages** – בכל הפעלה, קובץ קטן מאתר הפרויקט שאומר אם אחד השירותים שלמעלה הופסק. לא נשלח בו שום מידע עליך, אבל השרת רואה את כתובת ה-IP, כמו בכל פנייה לאתר.
+- **ויקיפדיה / ויקינתונים** – שם המקום שבחרת, כשאתה פותח את הכרטיס שלו, ומספרי פריטים של מקומות כדי להביא את שמם בעברית.
+- **חיפוש של OpenStreetMap** (Nominatim) **וּויקינתונים** – הטקסט שהקלדת, כשאתה מחפש אזור להורדה מראש לטיול, או מקום לנעיצה בכל העולם.
+לשירותים האלה מדיניות פרטיות משלהם. קישור "Google Maps" פותח את גוגל מפות רק כשאתה לוחץ עליו.
+
+## הקראה
+ההקראה בנסיעה משתמשת במנוע הדיבור של הטלפון.
+
+## מה נשמר בטלפון
+ההגדרות, הכיול, המקומות הנעוצים ומידע על מקומות ועל גבהים שהורד (כולל אזורים שהורדו מראש לטיול) נשמרים בטלפון בלבד, ונמחקים כשמוחקים את האפליקציה או את הנתונים שלה.
+
+## הודעה למפתח ("כתבו לי")
+רק אם שולחים הודעה בטופס "✉️ כתבו לי", נשלחים למפתח: מה שכתבת, פרטי הקשר אם השארת, צילום המסך אם סימנת לצרף אותו (אפשר להבין ממנו איפה צולם), גרסת האפליקציה וסוג הטלפון.
+ההודעה עוברת דרך Google (Apps Script) ונשמרת בתיבת המייל ובגיליון של המפתח. היא משמשת רק לטיפול בפנייה ולשיפור האפליקציה, ולא נמסרת לאחרים. אפשר לבקש למחוק אותה, באותו טופס.
+
+## ילדים
+מלבד הודעה ששולחים מרצון בטופס, האפליקציה לא אוספת מידע אישי מאף אחד, כולל ילדים.
+
+## יצירת קשר
+שאלות: https://github.com/ZvikaZ/ma-roim/issues
+
+---
+
+# Privacy Policy – Ma Roim ("What do you see?")
+
+Updated: December 6, 2026
+
+Ma Roim shows the names of mountains, towns and landmarks over the camera view.
+It has no sign-up, no ads, and no analytics or tracking.
+
+**Camera.** The camera image is shown and processed on the phone only (for example to detect
+the skyline for calibration). It is not stored or sent anywhere. The exceptions are the 📷 photo
+button, which saves what is on the screen to your phone's gallery, and the "save for review" button
+(hidden by default), which saves an image on your phone; both only when you tap them. A screenshot
+is sent to the developer only if you choose to attach it to a message (see below).
+
+**Location.** Your location is used on the phone to work out what is in front of you. We run no
+server and keep no copy of it. To fetch data, the app contacts public third-party services that
+therefore see your approximate area: elevation tiles (Amazon S3 Terrain Tiles); OpenStreetMap
+Overpass (only outside the area whose data ships with the app, or on manual refresh); OSRM
+(Android only: your location and the destination, to show driving time when you open a place);
+GitHub Pages (on each launch, a small file from the project's website that says whether one of these
+services was switched off; nothing about you is sent, but like any website it sees your IP address); Wikipedia /
+Wikidata (the name of a place you open, and item numbers of places to get their Hebrew names);
+OpenStreetMap search (Nominatim) and Wikidata (the text you type when looking for an area to
+download for a trip, or when searching the whole world for a place to pin). These services have their own privacy policies.
+The Google Maps link opens Google Maps only when you tap it.
+
+**Speech.** Spoken narration uses the phone's own text-to-speech engine.
+
+**Stored on the phone.** Settings, calibration, pinned places and downloaded place and elevation
+data (including areas downloaded in advance for a trip) stay on the phone and
+are deleted when you uninstall the app or clear its data.
+
+**Message to the developer.** Only if you send a message with the "✉️ כתבו לי" (write to me) form,
+the developer receives: your text, your contact details if you gave them, a screenshot if you chose
+to attach it (it may show where it was taken), the app version and the phone type. The message goes
+through Google (Apps Script) and is kept in the developer's mailbox and spreadsheet. It is used only
+to handle your message and improve the app, and is not passed on. You can ask for it to be deleted
+with the same form.
+
+**Children.** Apart from a message someone chooses to send with the form, the app collects no
+personal information from anyone, including children.
+
+**Contact.** https://github.com/ZvikaZ/ma-roim/issues

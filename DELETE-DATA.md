@@ -1,0 +1,33 @@
+# מחיקת מידע – מה רואים?
+
+**איך מבקשים למחוק הודעה ששלחתם למפתח (צביקה הרמתי):**
+
+1. פותחים את האפליקציה "מה רואים?" ונכנסים ל-⚙ הגדרות.
+2. לוחצים על **✉️ כתבו לי** (למטה).
+3. כותבים "נא למחוק את ההודעה שלי", עם התאריך המשוער שבו נשלחה ועם פרטי הקשר שהשארתם בה (אם השארתם), כדי שאפשר יהיה למצוא אותה.
+
+**מה נמחק:** ההודעה, פרטי הקשר, צילום המסך, גרסת האפליקציה וסוג הטלפון, מתיבת המייל ומהגיליון של המפתח. גם בקשת המחיקה עצמה נמחקת. לא נשמר עותק.
+
+**מה שנמצא רק בטלפון** (הגדרות, כיול, מקומות נעוצים, אזורים שהורדו) לא מגיע למפתח, ונמחק כשמסירים את האפליקציה או מנקים את הנתונים שלה. תמונות ששמרתם בגלריה אפשר למחוק גם ישירות מהגלריה.
+
+[מדיניות הפרטיות המלאה](PRIVACY.md)
+
+---
+
+# Delete your data – Ma Roim ("מה רואים?")
+
+**To ask for a message you sent to the developer (צביקה הרמתי) to be deleted:**
+
+1. Open the app and go to ⚙ Settings (הגדרות).
+2. Tap the **✉️** button (כתבו לי in Hebrew), near the bottom.
+3. Write "please delete my message", with the approximate date you sent it and the contact details
+   you gave in it (if any), so that it can be found.
+
+**What is deleted:** the message, contact details, screenshot, app version and phone type, from the
+developer's mailbox and spreadsheet. The deletion request itself is deleted too. No copy is kept.
+
+**What is only on your phone** (settings, calibration, pinned places, downloaded areas) never reaches
+the developer, and is deleted when you uninstall the app or clear its data. Photos you saved can also
+be deleted directly in the gallery.
+
+[Full privacy policy](PRIVACY.md)
