@@ -8,6 +8,8 @@
 
 **מה נמחק:** ההודעה, פרטי הקשר, צילום המסך, גרסת האפליקציה וסוג הטלפון, מתיבת המייל ומהגיליון של המפתח. גם בקשת המחיקה עצמה נמחקת. לא נשמר עותק.
 
+**דיווח בהקלטה** ("הראו לנו בעיה": סרטון, מיקום ונתוני חיישנים) נמחק אוטומטית אחרי 90 יום. כדי למחוק אותו מוקדם יותר, כותבים באותו טופס "נא למחוק את ההקלטה שלי" עם התאריך והשעה המשוערים שבהם נשלחה.
+
 **מה שנמצא רק בטלפון** (הגדרות, כיול, מקומות נעוצים, אזורים שהורדו) לא מגיע למפתח, ונמחק כשמסירים את האפליקציה או מנקים את הנתונים שלה. תמונות ששמרתם בגלריה אפשר למחוק גם ישירות מהגלריה.
 
 [מדיניות הפרטיות המלאה](PRIVACY.md)
@@ -25,6 +27,10 @@
 
 **What is deleted:** the message, contact details, screenshot, app version and phone type, from the
 developer's mailbox and spreadsheet. The deletion request itself is deleted too. No copy is kept.
+
+**A recorded report** ("show us a problem": video, location and sensor data) is deleted automatically
+after 90 days. To have it deleted sooner, write "please delete my recording" in the same form, with
+the approximate date and time you sent it.
 
 **What is only on your phone** (settings, calibration, pinned places, downloaded areas) never reaches
 the developer, and is deleted when you uninstall the app or clear its data. Photos you saved can also

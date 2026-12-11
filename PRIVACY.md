@@ -30,8 +30,12 @@
 רק אם שולחים הודעה בטופס "✉️ כתבו לי", נשלחים למפתח: מה שכתבת, פרטי הקשר אם השארת, צילום המסך אם סימנת לצרף אותו (אפשר להבין ממנו איפה צולם), גרסת האפליקציה וסוג הטלפון.
 ההודעה עוברת דרך Google (Apps Script) ונשמרת בתיבת המייל ובגיליון של המפתח. היא משמשת רק לטיפול בפנייה ולשיפור האפליקציה, ולא נמסרת לאחרים. אפשר לבקש למחוק אותה, באותו טופס.
 
+## דיווח על בעיה בהקלטה ("הראו לנו בעיה")
+רק אם מקליטים ולוחצים "שלח", נשלחים למפתח: הסרטון מהמצלמה (בלי קול, עד דקה), המיקום המדויק שלך בזמן ההקלטה, נתוני החיישנים (מצפן, ג'ירוסקופ), תמונות קטנות של המסך, מה שהאפליקציה הציגה ועשתה בזמן ההקלטה, ההגדרות שלה (בלי המקומות הנעוצים), מה שכתבת ופרטי הקשר אם השארת, גרסת האפליקציה וסוג הטלפון.
+הדיווח עובר דרך Google (Apps Script) ונשמר במאגר פרטי ב-GitHub שרק המפתח יכול לראות, ומשם הוא מנותח, גם בעזרת Claude (של Anthropic). הוא משמש רק לתיקון הבעיה ולשיפור האפליקציה, לא נמסר לאחרים, ונמחק אוטומטית אחרי 90 יום. אפשר לבקש למחוק אותו מוקדם יותר, בטופס "כתבו לי".
+
 ## ילדים
-מלבד הודעה ששולחים מרצון בטופס, האפליקציה לא אוספת מידע אישי מאף אחד, כולל ילדים.
+מלבד הודעה או דיווח ששולחים מרצון, האפליקציה לא אוספת מידע אישי מאף אחד, כולל ילדים.
 
 ## יצירת קשר
 שאלות: https://github.com/ZvikaZ/ma-roim/issues
@@ -76,7 +80,17 @@ through Google (Apps Script) and is kept in the developer's mailbox and spreadsh
 to handle your message and improve the app, and is not passed on. You can ask for it to be deleted
 with the same form.
 
-**Children.** Apart from a message someone chooses to send with the form, the app collects no
-personal information from anyone, including children.
+**Reporting a problem with a recording ("show us a problem").** Only if you record and tap Send, the
+developer receives: the camera video (no sound, up to a minute), your precise location during the
+recording, the sensor data (compass, gyroscope), small pictures of the screen, what the app showed and
+did during the recording, its settings (without your pinned places), your note and contact details if
+you gave them, the app version and the phone type. The report goes through Google (Apps Script) and is
+kept in a private GitHub repository that only the developer can see, where it is analysed, also with
+the help of Claude (by Anthropic). It is used only to fix the problem and improve the app, is not
+passed on, and is deleted automatically after 90 days. You can ask for it to be deleted sooner with
+the "✉️ כתבו לי" (write to me) form.
+
+**Children.** Apart from a message or report someone chooses to send, the app collects no personal
+information from anyone, including children.
 
 **Contact.** https://github.com/ZvikaZ/ma-roim/issues
