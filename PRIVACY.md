@@ -7,7 +7,7 @@
 
 ## מצלמה
 תמונת המצלמה מוצגת ומעובדת בטלפון בלבד (למשל לזיהוי קו הרכס לכיול). היא לא נשמרת ולא נשלחת לשום מקום.
-חריגים: כפתור 📷 צילום שומר את מה שעל המסך בגלריה של הטלפון שלך, וכפתור "שמור לבדיקה" (מוסתר כברירת מחדל) שומר תמונה בטלפון, רק כשלוחצים עליהם. מה תעשה בקבצים בידיים שלך. צילום מסך נשלח למפתח רק אם סימנת לצרף אותו להודעה (ראו "הודעה למפתח").
+חריגים: כפתור 📷 צילום שומר את מה שעל המסך בגלריה של הטלפון שלך, רק כשלוחצים עליו; וכפתור "צלם לבדיקה" (מוסתר כברירת מחדל) מצלם תמונה אחת, ורק אם לוחצים "שלח" היא נשלחת למפתח עם המיקום, נתוני החיישנים ומה שכתבת, ונמחקת אחרי 90 יום. מה תעשה בקבצים בידיים שלך. צילום מסך נשלח למפתח רק אם סימנת לצרף אותו להודעה (ראו "הודעה למפתח").
 
 ## מיקום
 המיקום שלך משמש בטלפון לחישוב מה נמצא מולך. הוא לא נשמר בשרת שלנו (אין לנו שרת) ולא נמסר למפרסמים.
@@ -51,8 +51,10 @@ It has no sign-up, no ads, and no analytics or tracking.
 
 **Camera.** The camera image is shown and processed on the phone only (for example to detect
 the skyline for calibration). It is not stored or sent anywhere. The exceptions are the 📷 photo
-button, which saves what is on the screen to your phone's gallery, and the "save for review" button
-(hidden by default), which saves an image on your phone; both only when you tap them. A screenshot
+button, which saves what is on the screen to your phone's gallery, only when you tap it; and the
+"picture for checking" button (hidden by default), which takes one picture and, only if you tap Send,
+sends it to the developer with your location, the sensor data and what you wrote; it is deleted after
+90 days. A screenshot
 is sent to the developer only if you choose to attach it to a message (see below).
 
 **Location.** Your location is used on the phone to work out what is in front of you. We run no
