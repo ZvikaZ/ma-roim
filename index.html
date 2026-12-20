@@ -34,13 +34,17 @@ if (/[?&]get\b/.test(location.search) && /Android/.test(navigator.userAgent)) lo
   .soon { margin-top: 4px; color: #c9d4e3; }
   h3 { margin: 24px 0 0; font-size: 18px; }
   h3 + .store { margin-top: 8px; }
+  .shots { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 20px 0 4px; padding-bottom: 6px; }
+  .shots a { flex: 0 0 auto; scroll-snap-align: start; }
+  .shots img { display: block; height: 240px; width: auto; border-radius: 12px; }
 </style>
 </head>
 <body>
 <main>
   <header><img src="icon-192.png" alt=""><h1>מה רואים?</h1></header>
   <p>מכוונים את הטלפון לנוף, ועל תמונת המצלמה מופיעים שמות ההרים, היישובים והאתרים שמולכם.</p>
-  <a href="teaser.jpg"><img class="teaser" src="teaser.jpg" width="1500" height="710" alt="צילום מהאפליקציה: נוף הרים, ומעליו שמות היישובים וההרים והמרחק לכל אחד"></a>
+  <div class="shots" tabindex="0" aria-label="האפליקציה מצוירת על תמונות אמיתיות. גוללים הצידה לעוד תמונות, ולוחצים על תמונה כדי להגדיל."><a href="shots/he-1-golan.jpg"><img src="shots/he-1-golan.jpg" width="1200" height="600" loading="lazy" alt="רמת הגולן והחרמון"></a><a href="shots/he-2-matterhorn.jpg"><img src="shots/he-2-matterhorn.jpg" width="450" height="900" loading="lazy" alt="המטרהורן, שווייץ"></a><a href="shots/he-3-jerusalem.jpg"><img src="shots/he-3-jerusalem.jpg" width="1200" height="600" loading="lazy" alt="ירושלים"></a><a href="shots/he-4-yosemite.jpg"><img src="shots/he-4-yosemite.jpg" width="1200" height="600" loading="lazy" alt="יוסמיטי, ארצות הברית"></a><a href="shots/he-5-zermatt.jpg"><img src="shots/he-5-zermatt.jpg" width="450" height="900" loading="lazy" alt="ההרים מעל צרמט, שווייץ"></a><a href="shots/he-6-capetown.jpg"><img src="shots/he-6-capetown.jpg" width="1200" height="600" loading="lazy" alt="קייפטאון, דרום אפריקה"></a></div>
+  <p><small>האפליקציה מצוירת על תמונות אמיתיות. גוללים הצידה לעוד תמונות, ולוחצים על תמונה כדי להגדיל.</small></p>
   <h3>אנדרואיד</h3>
   <a class="store" href="https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim">להורדה מ-Google Play</a>
   <h3>אייפון</h3>
@@ -56,6 +60,8 @@ if (/[?&]get\b/.test(location.search) && /Android/.test(navigator.userAgent)) lo
   <section class="en" lang="en" dir="ltr">
     <h2>Ma Roim</h2>
     <p>Point your phone at the view, and the names of the mountains, towns and landmarks in front of you appear over the camera picture.</p>
+    <div class="shots" tabindex="0" aria-label="The app drawn over real photos. Scroll sideways for more, and tap a picture to see it larger."><a href="shots/en-1-matterhorn.jpg"><img src="shots/en-1-matterhorn.jpg" width="450" height="900" loading="lazy" alt="The Matterhorn, Switzerland"></a><a href="shots/en-2-yosemite.jpg"><img src="shots/en-2-yosemite.jpg" width="1200" height="600" loading="lazy" alt="Yosemite, United States"></a><a href="shots/en-3-capetown.jpg"><img src="shots/en-3-capetown.jpg" width="1200" height="600" loading="lazy" alt="Cape Town, South Africa"></a><a href="shots/en-4-jerusalem.jpg"><img src="shots/en-4-jerusalem.jpg" width="1200" height="600" loading="lazy" alt="Jerusalem"></a><a href="shots/en-5-zermatt.jpg"><img src="shots/en-5-zermatt.jpg" width="450" height="900" loading="lazy" alt="Above Zermatt, Switzerland"></a><a href="shots/en-6-golan.jpg"><img src="shots/en-6-golan.jpg" width="1200" height="600" loading="lazy" alt="The Golan and Mount Hermon"></a></div>
+    <p><small>The app drawn over real photos. Scroll sideways for more, and tap a picture to see it larger.</small></p>
     <h3>Android</h3>
     <a class="store" href="https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim">Get it on Google Play</a>
     <h3>iPhone</h3>
