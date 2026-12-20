@@ -12,6 +12,10 @@
 <meta property="og:description" content="מכוונים את הטלפון לנוף ורואים את שמות ההרים, היישובים והאתרים.">
 <meta property="og:image" content="https://zvikaz.github.io/ma-roim/teaser.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<script>
+// "Tell a friend" in the app sends ...?get: an Android goes straight to Google Play. (iPhone: to the App Store, once the app is there.)
+if (/[?&]get\b/.test(location.search) && /Android/.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim');
+</script>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 17px/1.6 system-ui, sans-serif; background: #0e2240; color: #eef2f8; }
