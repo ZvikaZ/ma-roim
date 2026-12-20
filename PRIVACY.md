@@ -28,7 +28,7 @@
 
 ## הודעה למפתח ("כתבו לי")
 רק אם שולחים הודעה בטופס "✉️ כתבו לי", נשלחים למפתח: מה שכתבת, פרטי הקשר אם השארת, צילום המסך אם סימנת לצרף אותו (אפשר להבין ממנו איפה צולם), גרסת האפליקציה וסוג הטלפון.
-ההודעה עוברת דרך Google (Apps Script) ונשמרת בתיבת המייל ובגיליון של המפתח; צילום מסך נשמר גם במאגר פרטי שלו ב-GitHub, ונמחק משם אחרי 90 יום. היא משמשת רק לטיפול בפנייה ולשיפור האפליקציה, ולא נמסרת לאחרים. אפשר לבקש למחוק אותה, באותו טופס.
+ההודעה עוברת דרך Google (Apps Script) ונשמרת בתיבת המייל ובגיליון של המפתח, ונקראת גם בעזרת Claude (של Anthropic); צילום מסך נשמר גם במאגר פרטי שלו ב-GitHub, ונמחק משם אחרי 90 יום. היא משמשת רק לטיפול בפנייה ולשיפור האפליקציה, ולא נמסרת לאחרים. אפשר לבקש למחוק אותה, באותו טופס.
 
 ## דיווח על בעיה בהקלטה ("הראו לנו בעיה")
 רק אם מקליטים ולוחצים "שלח", נשלחים למפתח: סרטון של המסך (התמונה מהמצלמה עם השמות, בלי קול, עד דקה), המיקום המדויק שלך בזמן ההקלטה, נתוני החיישנים (מצפן, ג'ירוסקופ), תמונות קטנות מהמצלמה, מה שהאפליקציה הציגה ועשתה בזמן ההקלטה, ההגדרות שלה (בלי המקומות הנעוצים), מה שכתבת ופרטי הקשר אם השארת, גרסת האפליקציה וסוג הטלפון.
@@ -78,7 +78,7 @@ are deleted when you uninstall the app or clear its data.
 **Message to the developer.** Only if you send a message with the "✉️ כתבו לי" (write to me) form,
 the developer receives: your text, your contact details if you gave them, a screenshot if you chose
 to attach it (it may show where it was taken), the app version and the phone type. The message goes
-through Google (Apps Script) and is kept in the developer's mailbox and spreadsheet; a screenshot is also kept in a private GitHub repository of the developer and deleted from there after 90 days. It is used only
+through Google (Apps Script), is kept in the developer's mailbox and spreadsheet, and is also read with the help of Claude (by Anthropic); a screenshot is also kept in a private GitHub repository of the developer and deleted from there after 90 days. It is used only
 to handle your message and improve the app, and is not passed on. You can ask for it to be deleted
 with the same form.
 
