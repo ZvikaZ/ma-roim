@@ -13,8 +13,11 @@
 <meta property="og:image" content="https://zvikaz.github.io/ma-roim/teaser.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-// "Tell a friend" in the app sends ...?get: an Android goes straight to Google Play. (iPhone: to the App Store, once the app is there.)
-if (/[?&]get\b/.test(location.search) && /Android/.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim');
+// "Tell a friend" in the app sends ...?get: an Android goes straight to Google Play, an iPhone or iPad to the App Store.
+if (/[?&]get\b/.test(location.search)) {
+  if (/Android/.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim');
+  else if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) location.replace('https://apps.apple.com/app/id6845643864');
+}
 </script>
 <style>
   :root { color-scheme: dark; }
@@ -47,8 +50,7 @@ if (/[?&]get\b/.test(location.search) && /Android/.test(navigator.userAgent)) lo
   <h3>אנדרואיד</h3>
   <a class="store" href="https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim">להורדה מ-Google Play</a>
   <h3>אייפון</h3>
-  <a class="store" href="https://testflight.apple.com/join/czAuNWAp">הצטרפות לגרסת הניסיון</a>
-  <p class="soon">מתקינים קודם את <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>, האפליקציה של אפל לגרסאות ניסיון, ואז לוחצים על הכפתור. משהו לא עובד? כתבו לנו מתוך האפליקציה.</p>
+  <a class="store" href="https://apps.apple.com/app/id6845643864">להורדה מ-App Store</a>
   <ul>
     <li><a href="PRIVACY.html">מדיניות פרטיות</a></li>
     <li><a href="DELETE-DATA.html">מחיקת מידע</a></li>
@@ -63,8 +65,7 @@ if (/[?&]get\b/.test(location.search) && /Android/.test(navigator.userAgent)) lo
     <h3>Android</h3>
     <a class="store" href="https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim">Get it on Google Play</a>
     <h3>iPhone</h3>
-    <a class="store" href="https://testflight.apple.com/join/czAuNWAp">Join the beta</a>
-    <p class="soon">First install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>, Apple's app for trying beta versions, then tap the button. Something not working? Write to us from inside the app.</p>
+    <a class="store" href="https://apps.apple.com/app/id6845643864">Download on the App Store</a>
     <ul>
       <li><a href="PRIVACY.html">Privacy policy</a></li>
       <li><a href="DELETE-DATA.html">Delete your data</a></li>
