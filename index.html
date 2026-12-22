@@ -16,7 +16,7 @@
 // "Tell a friend" in the app sends ...?get: an Android goes straight to Google Play, an iPhone or iPad to the App Store.
 if (/[?&]get\b/.test(location.search)) {
   if (/Android/.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim');
-  else if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) location.replace('https://apps.apple.com/app/id6845643864');
+  else if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) location.replace(/^he|^iw/i.test(navigator.language) ? 'https://apps.apple.com/il/app/id6845643864?l=he' : 'https://apps.apple.com/app/id6845643864');  // Israel's store page is in English unless the link asks for Hebrew
 }
 </script>
 <style>
