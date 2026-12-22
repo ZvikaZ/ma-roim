@@ -13,10 +13,17 @@
 <meta property="og:image" content="https://zvikaz.github.io/ma-roim/teaser.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-// "Tell a friend" in the app sends ...?get: an Android goes straight to Google Play, an iPhone or iPad to the App Store.
+// "Tell a friend" in the app sends ...?get (also .../get/): an Android goes straight to Google Play, an iPhone or iPad to the App Store.
+// iPhone: first the App Store app itself (itms-apps:, it shows the page in the phone's language); if that did not open (some in-app
+// browsers refuse it), Apple's web page, in Hebrew when the phone is: that page ignores the phone's language and is English unless ?l=he.
 if (/[?&]get\b/.test(location.search)) {
-  if (/Android/.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim');
-  else if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) location.replace('https://apps.apple.com/app/id6845643864');
+  const ua = navigator.userAgent, he = /^he|^iw/i.test(navigator.language || '');
+  if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim');
+  else if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
+    const web = 'https://apps.apple.com/il/app/id6845643864' + (he ? '?l=he' : '?l=en');
+    setTimeout(() => { if (document.visibilityState === 'visible') location.replace(web); }, 1500);
+    location.href = 'itms-apps://apps.apple.com/il/app/id6845643864';
+  }
 }
 </script>
 <style>
@@ -65,7 +72,7 @@ if (/[?&]get\b/.test(location.search)) {
     <h3>Android</h3>
     <a class="store" href="https://play.google.com/store/apps/details?id=io.github.zvikaz.maroim">Get it on Google Play</a>
     <h3>iPhone</h3>
-    <a class="store" href="https://apps.apple.com/app/id6845643864">Download on the App Store</a>
+    <a class="store" href="https://apps.apple.com/app/id6845643864?l=en">Download on the App Store</a>
     <ul>
       <li><a href="PRIVACY.html">Privacy policy</a></li>
       <li><a href="DELETE-DATA.html">Delete your data</a></li>
