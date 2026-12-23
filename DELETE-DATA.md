@@ -16,7 +16,7 @@
 
 ---
 
-# Delete your data – Ma Roim ("מה רואים?")
+# Delete your data – Namescape ("Ma Roim", "מה רואים?")
 
 **To ask for a message you sent to the developer (צביקה הרמתי) to be deleted:**
 

@@ -42,11 +42,11 @@
 
 ---
 
-# Privacy Policy – Ma Roim ("What do you see?")
+# Privacy Policy – Namescape ("Ma Roim", "מה רואים?")
 
 Updated: December 6, 2026
 
-Ma Roim shows the names of mountains, towns and landmarks over the camera view.
+Namescape shows the names of mountains, towns and landmarks over the camera view.
 It has no sign-up, no ads, and no analytics or tracking.
 
 **Camera.** The camera image is shown and processed on the phone only (for example to detect

@@ -1,4 +1,4 @@
-# מה רואים? · Ma Roim
+# מה רואים? · Namescape
 
 מכוונים את הטלפון לנוף ורואים את שמות ההרים, היישובים והאתרים.
 Point your phone at the view and see the names of the mountains, towns and landmarks.

@@ -1,6 +1,6 @@
 # נתוני המקומות · Place data
 
-The places and roads the app "מה רואים?" (Ma Roim) ships with, for Israel and its surroundings:
+The places and roads the app "מה רואים?" (Namescape) ships with, for Israel and its surroundings:
 
 - [`landmarks.json`](landmarks.json): mountains, settlements, landmarks, with their names in Hebrew and English.
 - [`roads.json`](roads.json): road numbers and rivers.
